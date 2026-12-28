@@ -1,4 +1,4 @@
-# APS 3
+# N-Queens
 ## Integrantes
 - Brenda de Oliveira Lima
 - Miqueias Ayron Mamedes Ferreira
